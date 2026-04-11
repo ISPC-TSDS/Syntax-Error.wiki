@@ -30,4 +30,5 @@ A continuación, se documenta la información de los integrantes del proyecto y 
 * **Osess, Gaston Faustino Alejandro**
   * DNI: 35588172
   * Correo: choloman14@gmail.com
-  * Usuario de Git: `[A completar]`
+  * Usuario de Git: cholobackcod
+
