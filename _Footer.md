@@ -10,7 +10,7 @@ A continuación, se documenta la información de los integrantes del proyecto y 
 * **Monje, Sofia Florencia**
   * DNI: 39420278
   * Correo: sofia_02_monje@hotmail.com
-  * Usuario de Git: `somonje
+  * Usuario de Git: somonje
 
 * **Udovich, Federico David**
   * DNI: 42383964
