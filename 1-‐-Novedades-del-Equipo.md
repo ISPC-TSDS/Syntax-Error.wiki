@@ -1,5 +1,3 @@
-# Novedades del Equipo
-
 A continuación, se documenta la información de los integrantes del proyecto y sus respectivos usuarios de Git para las confirmaciones:
 
 * **Pierrestegui, Federico Martin**
