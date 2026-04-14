@@ -22,8 +22,8 @@ A continuación, se documenta la información de los integrantes del proyecto y 
 
 * **Mondadori, Giselda Soledad**
   * DNI: 29255135
-  * Correo: giselda.s.mondadori@gmail.com
-  * Usuario de Git: `[A completar]`
+  * Correo: giseldamondadori@hotmail.com
+  * Usuario de Git: G-Mon4
 
 * **Osess, Gaston Faustino Alejandro**
   * DNI: 35588172
