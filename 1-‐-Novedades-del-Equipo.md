@@ -3,7 +3,7 @@ A continuación, se documenta la información de los integrantes del proyecto y 
 * **Pierrestegui, Federico Martin**
   * DNI: 35257982
   * Correo: pierresteguifederico@gmail.com
-  * Usuario de Git: `[A completar]`
+  * Usuario de Git: pierresteguifederico
 
 * **Monje, Sofia Florencia**
   * DNI: 39420278
