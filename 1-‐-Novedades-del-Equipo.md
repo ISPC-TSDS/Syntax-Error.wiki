@@ -13,7 +13,7 @@ A continuación, se documenta la información de los integrantes del proyecto y 
 * **Udovich, Federico David**
   * DNI: 42383964
   * Correo: udovichfederico@gmail.com
-  * Usuario de Git: fedeudovich
+  * Usuario de Git: FedeUdovich
 
 * **Bianchi Nuñez, Víctor Andrés**
   * DNI: 42258135
