@@ -18,7 +18,7 @@ A continuación, se documenta la información de los integrantes del proyecto y 
 * **Bianchi Nuñez, Víctor Andrés**
   * DNI: 42258135
   * Correo: andresbianchi.ok@gmail.com
-  * Usuario de Git: `[A completar]`
+  * Usuario de Git: andresbianchiispc
 
 * **Mondadori, Giselda Soledad**
   * DNI: 29255135
