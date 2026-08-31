@@ -2,4 +2,4 @@ LINK DOC CASOS DE USO: https://docs.google.com/document/d/1PWHcW76flDwvUHOL6TlLu
 
 DOCUMENTO WORD:
 
-[EA3 - Casos de uso (3).docx](https://github.com/user-attachments/files/31622819/EA3.-.Casos.de.uso.3.docx)
+[EA4 - Casos de uso.docx](https://github.com/user-attachments/files/31625180/EA4.-.Casos.de.uso.docx)
